@@ -94,7 +94,7 @@ storage/vdb_entities.json
 storage/vdb_relationships.json
 ```
 
-完整 `models/` 约为 4.3 GB，完整 `storage/` 约为 11 GB。按实际字节数计算，下载后的总占用约为 15.8 GB，文件系统还应预留额外运行空间。缺少任何 `vdb_*.json` 或 `kv_store_*.json` 都可能导致索引不完整，不应只下载部分文件。
+服务器上 `models/` 通过硬链接和软链接复用模型权重，物理占用约为 4.3 GB；Hugging Face 下载到普通文件系统后会展开这些链接，`models/` 的逻辑文件量约为 13.7 GB。`storage/` 约为 11.3 GB，因此完整下载量约为 25.0 GB，建议至少预留 30 GB 可用空间。缺少任何 `vdb_*.json` 或 `kv_store_*.json` 都可能导致索引不完整，不应只下载部分文件。
 
 ### 5. 配置本地路径
 
