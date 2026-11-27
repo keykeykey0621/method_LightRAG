@@ -1,0 +1,54 @@
+{
+  "domains": {
+    "OER知识推理.jsonl": {
+      "queries": 79,
+      "recall_at_5": 0.557,
+      "precision_at_5": 0.1316,
+      "mean_relevant_at_5": 0.6582,
+      "recall_at_10": 0.5823,
+      "precision_at_10": 0.0747,
+      "mean_relevant_at_10": 0.7468,
+      "output": "results/recall_eval/full_llm_judged/OER知识推理.jsonl"
+    },
+    "数据库调用.jsonl": {
+      "queries": 72,
+      "recall_at_5": 0.6528,
+      "precision_at_5": 0.1722,
+      "mean_relevant_at_5": 0.8611,
+      "recall_at_10": 0.7917,
+      "precision_at_10": 0.1361,
+      "mean_relevant_at_10": 1.3611,
+      "output": "results/recall_eval/full_llm_judged/数据库调用.jsonl"
+    },
+    "煤化工催化剂.jsonl": {
+      "queries": 114,
+      "recall_at_5": 0.1842,
+      "precision_at_5": 0.0456,
+      "mean_relevant_at_5": 0.2281,
+      "recall_at_10": 0.2105,
+      "precision_at_10": 0.0333,
+      "mean_relevant_at_10": 0.3333,
+      "output": "results/recall_eval/full_llm_judged/煤化工催化剂.jsonl"
+    },
+    "酶的定向改造.jsonl": {
+      "queries": 39,
+      "recall_at_5": 0.4872,
+      "precision_at_5": 0.1333,
+      "mean_relevant_at_5": 0.6667,
+      "recall_at_10": 0.5128,
+      "precision_at_10": 0.0872,
+      "mean_relevant_at_10": 0.8718,
+      "output": "results/recall_eval/full_llm_judged/酶的定向改造.jsonl"
+    }
+  },
+  "overall": {
+    "queries": 304,
+    "recall_at_5": 0.4309,
+    "precision_at_5": 0.1092,
+    "mean_relevant_at_5": 0.5461,
+    "recall_at_10": 0.4836,
+    "precision_at_10": 0.0753,
+    "mean_relevant_at_10": 0.7533
+  },
+  "total_wall_seconds": 1665.748
+}

@@ -1,0 +1,30 @@
+{
+  "index_load_seconds": 256.724,
+  "domains": {
+    "酶的定向改造.jsonl": {
+      "queries": 39,
+      "mean_retrieval_seconds": 29.543,
+      "wall_seconds": 62.4,
+      "output": "results/recall_eval/full_raw/酶的定向改造.jsonl"
+    },
+    "数据库调用.jsonl": {
+      "queries": 72,
+      "mean_retrieval_seconds": 114.19,
+      "wall_seconds": 227.726,
+      "output": "results/recall_eval/full_raw/数据库调用.jsonl"
+    },
+    "OER知识推理.jsonl": {
+      "queries": 79,
+      "mean_retrieval_seconds": 125.712,
+      "wall_seconds": 250.647,
+      "output": "results/recall_eval/full_raw/OER知识推理.jsonl"
+    },
+    "煤化工催化剂.jsonl": {
+      "queries": 114,
+      "mean_retrieval_seconds": 179.837,
+      "wall_seconds": 360.64,
+      "output": "results/recall_eval/full_raw/煤化工催化剂.jsonl"
+    }
+  },
+  "total_wall_seconds": 1158.925
+}

@@ -1,0 +1,64 @@
+{
+  "definition": "benchmark compare_context.keyword_recall: unique gold-context tokens of length >=3 found in concatenated Top-K candidate content",
+  "domains": {
+    "OER知识推理.jsonl": {
+      "queries": 79,
+      "keyword_recall_at_5": 0.553157,
+      "keyword_recall_at_5_median": 0.568966,
+      "keyword_recall_at_5_min": 0.27451,
+      "keyword_recall_at_5_max": 0.842697,
+      "keyword_recall_at_10": 0.61982,
+      "keyword_recall_at_10_median": 0.623188,
+      "keyword_recall_at_10_min": 0.402985,
+      "keyword_recall_at_10_max": 0.853933,
+      "output": "results/recall_eval/full_benchmark_scored/OER知识推理.jsonl"
+    },
+    "数据库调用.jsonl": {
+      "queries": 72,
+      "keyword_recall_at_5": 0.410484,
+      "keyword_recall_at_5_median": 0.406423,
+      "keyword_recall_at_5_min": 0.142222,
+      "keyword_recall_at_5_max": 0.672414,
+      "keyword_recall_at_10": 0.537018,
+      "keyword_recall_at_10_median": 0.542139,
+      "keyword_recall_at_10_min": 0.25,
+      "keyword_recall_at_10_max": 0.895028,
+      "output": "results/recall_eval/full_benchmark_scored/数据库调用.jsonl"
+    },
+    "煤化工催化剂.jsonl": {
+      "queries": 114,
+      "keyword_recall_at_5": 0.042049,
+      "keyword_recall_at_5_median": 0.037278,
+      "keyword_recall_at_5_min": 0.0,
+      "keyword_recall_at_5_max": 0.133333,
+      "keyword_recall_at_10": 0.053917,
+      "keyword_recall_at_10_median": 0.047332,
+      "keyword_recall_at_10_min": 0.0,
+      "keyword_recall_at_10_max": 0.218045,
+      "output": "results/recall_eval/full_benchmark_scored/煤化工催化剂.jsonl"
+    },
+    "酶的定向改造.jsonl": {
+      "queries": 39,
+      "keyword_recall_at_5": 0.30794,
+      "keyword_recall_at_5_median": 0.270142,
+      "keyword_recall_at_5_min": 0.100529,
+      "keyword_recall_at_5_max": 0.805556,
+      "keyword_recall_at_10": 0.3892,
+      "keyword_recall_at_10_median": 0.336788,
+      "keyword_recall_at_10_min": 0.112903,
+      "keyword_recall_at_10_max": 0.805556,
+      "output": "results/recall_eval/full_benchmark_scored/酶的定向改造.jsonl"
+    }
+  },
+  "overall": {
+    "queries": 304,
+    "keyword_recall_at_5": 0.296242,
+    "keyword_recall_at_5_median": 0.285666,
+    "keyword_recall_at_5_min": 0.0,
+    "keyword_recall_at_5_max": 0.842697,
+    "keyword_recall_at_10": 0.358409,
+    "keyword_recall_at_10_median": 0.404196,
+    "keyword_recall_at_10_min": 0.0,
+    "keyword_recall_at_10_max": 0.895028
+  }
+}

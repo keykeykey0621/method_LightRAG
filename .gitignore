@@ -1,0 +1,15 @@
+.env
+API_key.txt
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+models/*
+!models/.gitkeep
+storage/*
+!storage/.gitkeep
+
+results/recall_eval/full_raw/*.jsonl
+results/recall_eval/full_benchmark_scored/*.jsonl
+results/recall_eval/full_llm_judged/*.jsonl
